@@ -75,7 +75,7 @@ git init
 git add .
 git commit -m "Add Appium BDD Android messaging automation"
 git branch -M main
-git remote add origin https://github.com/<YOUR_USERNAME>/android-messaging-bdd-appium.git
+git remote add origin https://github.com/ganeshvaradan/android-messaging-bdd-appium.git
 git push -u origin main
 Replace <YOUR_USERNAME> with your GitHub username.
 
